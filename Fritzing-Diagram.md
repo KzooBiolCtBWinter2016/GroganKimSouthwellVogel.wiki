@@ -1,1 +1,5 @@
-fritz
+![](file:///Users/davidsouthwell/Desktop/Screen%20Shot%202016-03-09%20at%2010.06.54%20PM.png)
+
+
+
+In order to make a functioning aquarium heater with an Arduino board we needed a waterproof temperature sensor, an aquarium heater, a breadboard, an A/C adaptor, a 10k resistor and lots of wires as our materials. Our system contained one input (temperature readings) which was interpreted in our code by the Arduino board, and then a decision was made based on our desired equilibrium (22-28o C) whether or not to turn the heater on. The A/C adaptor as well as the temperature sensor were both wired directly to the Arduino board, and the heating element was plugged into the A/C adaptor. The temperature sensor had three connections including a ground pin, a digital input pin and 3.3V pin mediated by a 10k resistor. The A/C adaptor has two connections to the Arduino board including a ground pin, and an analog out pin.
